@@ -14,7 +14,7 @@ const roles = [
     org: "180 Degrees Consulting, BITS Goa",
     orgDesc: "The world's largest student-run consultancy, advising social enterprises and nonprofits pro bono.",
     title: "Consultant",
-    body: "Advise clients, including social enterprises and nonprofits, on strategy and growth.",
+    body: "Advise social enterprises, startups, governments, and nonprofits on strategy.",
   },
   {
     dates: "Jul – Oct 2026",
@@ -34,7 +34,7 @@ const roles = [
     dates: "Jul – Aug 2026",
     org: "Redstring",
     orgDesc: "A hiring platform used by 50+ companies, cutting average hiring turnaround from 23 days to under 3, backed by IIM Lucknow and TiE Hyderabad.",
-    title: "Growth & Strategy",
+    title: "Growth & Strategy Associate",
     body: "Drove growth strategy across a platform used by 50+ companies, including Swipe (YC), Scale Jobs, Keystone Robotix, Neuralis, Neogreens, and 18startup, supporting hiring from entry-level to CXO-level roles alongside the founding team.",
   },
   {
@@ -43,6 +43,13 @@ const roles = [
     orgDesc: "A startup intelligence platform connecting founders to funding and ecosystem partners.",
     title: "Growth",
     body: "Led 3 strategic partnerships with VCs, accelerators, and ecosystem partners, and grew an engaged community of 1,000+ founders, driving 20,000+ impressions and 50% follower growth.",
+  },
+  {
+    dates: "Jan – May 2026",
+    org: "BITS Pilani, Goa Campus",
+    orgDesc: "Research with Prof. Anirban Roy on tokenising carbon credits.",
+    title: "Undergraduate Researcher",
+    body: "Researched how tokenising carbon credits can build more accountable, tamper-proof systems for the carbon economy.",
   },
   {
     dates: "May – Dec 2025",

@@ -16,9 +16,11 @@ export default function About() {
           startup intelligence platform.
         </p>
         <p className="mt-4 text-base leading-[1.75] md:text-lg [text-wrap:pretty]">
-          I&rsquo;m currently studying Chemical Engineering at <strong>BITS Pilani, Goa</strong>, where I was elected
-          General Secretary of the Students&rsquo; Union, representing over 4,000 students. My research explores
-          tokenising carbon credits to build more accountable systems for the carbon economy. My interests sit at the
+          I&rsquo;m currently studying Chemical Engineering with a minor in Finance at <strong>BITS Pilani, Goa</strong>, where I was elected
+          General Secretary of the Students&rsquo; Union, representing over 4,000 students. I also
+          consult with 180 Degrees Consulting, advising social enterprises, startups, governments, and nonprofits on
+          strategy, and have researched tokenising carbon credits to build more accountable, tamper-proof systems for the
+          carbon economy. My interests sit at the
           intersection of venture capital, early-stage startups, growth, product management, and strategic partnerships.
         </p>
       </div>
