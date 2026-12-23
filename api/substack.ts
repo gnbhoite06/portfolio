@@ -16,7 +16,9 @@ export async function GET() {
   try {
     const res = await fetch(FEED, { headers: { "User-Agent": "Mozilla/5.0 (portfolio feed)" } });
     if (!res.ok) throw new Error(`Substack responded ${res.status}`);
-    const data = (await res.json()) as SubstackPost[];
+    const body = (await res.json()) as SubstackPost[] | { posts: SubstackPost[] };
+    // Substack has served both a bare array and { posts: [...] }.
+    const data = Array.isArray(body) ? body : body.posts;
 
     const posts = data
       .filter((p) => p.type === "newsletter" && p.audience === "everyone" && !SKIP_SLUGS.has(p.slug))
